@@ -2,7 +2,7 @@
   <img src="data/icons/mavernix.svg" alt="Mavernix" width="160">
 </p>
 
-<h1 align="center">Mavernix</h1>
+<h1 align="center">Mavernix-Darwinism</h1>
 
 <p align="center">
   <b>Turns your desktop more… lickable. now more polished and with added themes!</b><br>
@@ -13,7 +13,7 @@
   <a href="https://discord.gg/9JC4cWKzjT"><img src="https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white" alt="Join the Discord"></a>
 </p>
 
-Mavernix is a Linux desktop with a menu bar up top, a dock down below, and windows that cast real shadows. Under the hood it's built on [Wayfire](https://github.com/WayfireWM/wayfire) and [Quickshell](https://quickshell.org).
+Mavernix-Darwinism is a Linux desktop based on [Mavernix](https://github.com/Mavernix/mavernix) which is a desktop with a menu bar up top, a dock down below, and windows that cast real shadows. Under the hood it's built on [Wayfire](https://github.com/WayfireWM/wayfire) and [Quickshell](https://quickshell.org). It is meant to aiming the macOS Mavericks experience on Linux. Mavernix-Darwinism takes it to another level, to include newer versions of macOS.
 
 On a fresh install it looks pretty plain, and that's on purpose. The fun starts if you've still got an old installer for a classic system somewhere. Hand it to the Theme Installer and it builds the whole look right on your machine:
 
@@ -30,7 +30,16 @@ Mavernix doesn't ship any of Apple's files. Every look is built from your own co
   <img src="docs/images/sea-lion.jpg" alt="The Sea Lion look, dark on the left and light on the right">
 </p>
 
-## Install
+## Installing Mavernix
+
+This branch has a prebuilt binary in the releases section, it can be installed via pacman -U.
+Mavernix is built and tested on Arch Linux. It is in the AUR as [`mavernix`](https://aur.archlinux.org/packages/mavernix):
+
+```sh
+yay -S mavernix
+```
+
+## Installing Mavernix
 
 Mavernix is built and tested on Arch Linux. It is in the AUR as [`mavernix`](https://aur.archlinux.org/packages/mavernix):
 
